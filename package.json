@@ -1,0 +1,15 @@
+{
+  "name": "baba-maa-anniversary",
+  "version": "1.0.0",
+  "description": "A private, cute, and emotional anniversary wishing website for Baba & Maa ❤️",
+  "main": "index.html",
+  "scripts": {
+    "dev": "npx --yes http-server -p 8080 -c-1"
+  },
+  "keywords": [
+    "anniversary",
+    "love"
+  ],
+  "author": "Student Dev",
+  "license": "ISC"
+}

@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Anniversary Baba & Maa! ❤️</title>
+
+    <!-- 🔒 SECURITY & PRIVACY METADATA -->
+    <!-- These tags instruct search engines like Google not to list or cache this private family page -->
+    <meta name="robots" content="noindex, nofollow, noarchive">
+    <meta name="googlebot" content="noindex, nofollow, noarchive">
+
+    <!-- Playful and handwritten Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;700&family=Fredoka:wght@400;600;700&family=Kalam:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+
+    <!-- Link to our sweet styles -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 🎵 BACKGROUND ROMANTIC MUSIC -->
+    <!-- Play custom instrumental music added to the folder -->
+    <audio id="bg-music" src="Dhurandhar Himanshu Katara   Gehra Hua (instrumental).m4a" preload="auto" loop></audio>
+
+    <!-- 🌸 FLOATING CANVAS FOR CONFETTI & HEARTS -->
+    <canvas id="confetti-canvas"></canvas>
+    <div id="hearts-container"></div>
+
+    <!-- ========================================================
+         WELCOME / MUSIC REVEAL GATE (DIRECT ENTRANCE)
+         ======================================================== -->
+    <div id="welcome-screen" class="screen active">
+        <div class="envelope-card animated-entrance">
+            <div class="pulsing-heart-wrapper">
+                <div class="doodle-sparkle left">✨</div>
+                <div class="pulsing-heart">❤️</div>
+                <div class="doodle-sparkle right">✨</div>
+            </div>
+            <h2>A Special Surprise Awaits!</h2>
+            <p>Please turn up your volume for the sweet tune 🎵</p>
+            <button id="start-btn">Click here Baba & Maa ❤️</button>
+        </div>
+    </div>
+
+    <!-- ========================================================
+         SCREEN 3: THE MAIN SCRAPBOOK DASHBOARD
+         ======================================================== -->
+    <div id="main-dashboard" class="screen hide">
+        
+        <!-- Header Banner -->
+        <header class="dashboard-header">
+            <div class="sparkles-decor">✨ 🌸 ⭐ ✨</div>
+            <h1 class="main-title">Happy Marriage Anniversary<br><span class="highlight">Baba & Maa</span></h1>
+            <div class="date-badge">2 June 2026</div>
+        </header>
+
+        <div class="dashboard-container">
+            
+            <!-- ✍️ THE TYPEWRITER LETTER CARD -->
+            <section class="card letter-card">
+                <div class="paper-clip">📎</div>
+                <div class="letter-inner">
+                    <h3>My dear baba & Maa,</h3>
+                    <!-- The typewriter animation will type the text here -->
+                    <div id="typewriter-text" class="typewriter-box"></div>
+                    <div class="signature">
+                        <p>With endless love,</p>
+                        <p class="child-name">your's Adi</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 📸 INTERACTIVE POLAROID PHOTO GALLERY -->
+            <section class="gallery-section">
+                <h2 class="section-title">Memories of Baba & Maa 📸</h2>
+                <div class="polaroid-grid">
+                    
+                    <!-- Polaroid 1 -->
+                    <div class="polaroid polaroid-left">
+                        <div class="polaroid-image-container">
+                            <img src="baba_maa_1.jpg" alt="Baba & Maa Memory 1" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="placeholder-art" style="display: none;">
+                                <div class="sketch">💑</div>
+                                <span>Add Photo 1<br>(baba_maa_1.jpg)</span>
+                            </div>
+                        </div>
+                        <div class="polaroid-caption">2 June 2017</div>
+                    </div>
+
+                    <!-- Polaroid 2 -->
+                    <div class="polaroid polaroid-center">
+                        <div class="polaroid-image-container">
+                            <img src="baba_maa_2.jpg" alt="Baba & Maa Memory 2" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="placeholder-art" style="display: none;">
+                                <div class="sketch">🏠</div>
+                                <span>Add Photo 2<br>(baba_maa_2.jpg)</span>
+                            </div>
+                        </div>
+                        <div class="polaroid-caption">2 June 2018</div>
+                    </div>
+
+                    <!-- Polaroid 3 -->
+                    <div class="polaroid polaroid-right">
+                        <div class="polaroid-image-container">
+                            <img src="baba_maa_3.jpg" alt="Baba & Maa Memory 3" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                            <div class="placeholder-art" style="display: none;">
+                                <div class="sketch">✨</div>
+                                <span>Add Photo 3<br>(baba_maa_3.jpg)</span>
+                            </div>
+                        </div>
+                        <div class="polaroid-caption">22 May 2020</div>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- 💖 THE APPRECIATION DIAL (PLAYFUL & COZY LOVE SLIDER) -->
+            <section class="card appreciation-card">
+                <div class="paper-pin">📌</div>
+                <h3 class="appreciation-title">Our Family Happiness Dial 💝</h3>
+                <p class="appreciation-subtitle">Drag the slider to send warm hugs & hearts to Baba & Maa!</p>
+                
+                <div class="appreciation-meter">
+                    <div class="heart-dial-icon">💖</div>
+                    <div class="slider-wrapper">
+                        <input type="range" id="love-slider" min="100" max="999" value="100">
+                        <span id="slider-value">100%</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ❤️ CLICK FOR A SURPRISE SECTION -->
+            <section class="surprise-section">
+                <button id="surprise-btn" class="cute-bounce">Click for a Surprise! ❤️</button>
+            </section>
+
+        </div>
+        
+        <!-- Footer -->
+        <footer class="main-footer">
+            <p>Made with 💖 and tons of hugs for my amazing parents!</p>
+            <p class="copyright">Private Family Space © 2026</p>
+        </footer>
+    </div>
+
+    <!-- ========================================================
+         POPUP MODAL: SECRET SURPRISE LETTER
+         ======================================================== -->
+    <div id="surprise-modal" class="modal hidden">
+        <div class="modal-content animated-pop">
+            <span class="close-modal">&times;</span>
+            <div class="modal-doodle">💝</div>
+            <h2>हमारे प्यारे बाबा और माँ के लिए... 💖</h2>
+            <div class="modal-letter custom-poem-box">
+                <p class="poem-stanza">
+                    "जी करता है बाबा, हम पास तेरे उड़ आएं,<br>
+                    धूल तेरे चरणों की, माथे पर अपने लगाएं।
+                </p>
+                <p class="poem-stanza">
+                    दुनिया की इस भीड़ में, जब मन घबराता है,<br>
+                    कोई नहीं इस जग में, बस तू ही याद आता है।
+                </p>
+                <p class="poem-stanza">
+                    तेरी एक झलक पाकर, हम सारे दुःख भूल जाएं,<br>
+                    जी करता है बाबा, हम पास तेरे उड़ आएं...
+                </p>
+                <p class="poem-stanza">
+                    माँ की ममता का आँचल, और तेरा मिला सहारा,<br>
+                    भटक रही थी कश्ती, तूने दे दिया किनारा।
+                </p>
+                <p class="poem-stanza">
+                    इस पावन छत्रछाया में, हम अपनी उम्र बिताएं,<br>
+                    जी करता है बाबा, हम पास तेरे उड़ आएं...
+                </p>
+                <p class="poem-stanza">
+                    दूर भले बैठे हैं, पर दिल में मूरत तेरी है,<br>
+                    किस्मत की हर रेखा में, बाबा रहमत तेरी है।
+                </p>
+                <p class="poem-stanza">
+                    विवाह की इस पावन बेला पर, हम मंगल गीत सुनाएं,<br>
+                    जी करता है बाबा, हम पास तेरे उड़ आएं।"
+                </p>
+                <div class="poem-wishes">
+                    आप दोनों को शादी की सालगिरह की हार्दिक बधाई और अनंत प्यार! 🌟❤️
+                </div>
+            </div>
+            <button id="close-modal-btn">प्रणाम बाबा और माँ! 🤗❤️</button>
+        </div>
+    </div>
+
+    <!-- Sweet interactivity script -->
+    <script src="script.js"></script>
+</body>
+</html>
